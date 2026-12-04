@@ -1,0 +1,9 @@
+measure	value	note
+contigs in the tree set	121	
+with a virus tip	121	virus patristic distance
++ with coordinates	110	geographic distance
++ with a host in the COI tree	104	host COI distance
+pairs available	5356	the partial Mantel tests run on these
+host species in the overlap	11	
+distinct coordinates in the overlap	48	
+dropped for the host matrix	6	host values: (blank)

@@ -1,0 +1,4 @@
+subset	stratified_by	n_locations	n_contigs	n_pairs	mantel_r	p_value	permutations	interpretable	note
+within Culex tritaeniorhynchus	host species	21	29	406	0.071	0.218	999	yes	
+within Aedes albopictus	host species	10	26	325	0.98	0.001	999	yes	
+within China	country	39	89	3916	0.103	0.03	999	interpret with care: 89/110 of the located contigs are from China, so this removes contrast	same test as mantel_geography.tsv, where p is drawn under a single seed for all tests rather than one per test

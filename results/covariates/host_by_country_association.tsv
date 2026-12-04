@@ -1,0 +1,2 @@
+variable_a	variable_b	n	levels_a	levels_b	chi2	df	cramers_V	p_perm	permutations
+host_species	country	115	13	6	503.0	60	0.935	0.0001	9999

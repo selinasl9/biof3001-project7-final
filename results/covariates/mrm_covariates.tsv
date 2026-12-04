@@ -1,0 +1,6 @@
+term	standardised_coefficient	simple_r_with_virus	p_value
+geography_km	-0.0183	0.307	0.792
+host_coi	0.7293	0.773	0.001
+time_years	0.0894	0.331	0.057
+different_bioproject	0.0708	0.38	0.393
+model R2	0.6149		0.001

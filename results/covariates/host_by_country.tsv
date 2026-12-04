@@ -1,0 +1,15 @@
+host_species	Australia	Brazil	China	Finland	Trinidad and Tobago	USA	total	n_countries
+Aedes aegypti	0	0	4	0	0	1	5	2
+Aedes albopictus	0	0	26	0	0	0	26	1
+Coquillettidia venezuelensis	0	1	0	0	0	0	1	1
+Culex	0	0	3	0	0	0	3	1
+Culex gelidus	0	0	11	0	0	0	11	1
+Culex orientalis	0	0	15	0	0	0	15	1
+Culex pipiens	0	0	8	0	0	3	11	2
+Culex tarsalis	0	0	0	0	0	1	1	1
+Culex tritaeniorhynchus	0	0	32	0	0	0	32	1
+Haemagogus	0	0	0	0	1	0	1	1
+Ochlerotatus caspius	0	0	0	4	0	0	4	1
+Ochlerotatus procax	3	0	0	0	0	0	3	1
+Ochlerotatus vigilax	2	0	0	0	0	0	2	1
+total	5	1	99	4	1	5	115	

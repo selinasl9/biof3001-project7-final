@@ -1,0 +1,7 @@
+note	detail
+Runs screened	runs in the BioProjects taken on after screening, not runs that produced a contig
+Genomes	contigs in the tree set, one row each
+Clusters	CD-HIT clusters the country's genomes fall in
+Host taxa	the hosts of the genomes recovered, not of everything screened, so a country with no genomes is blank here and in the years column; host names given to species or genus; not identified is not counted, and (genus only) marks a host with no species in its BioSample
+Two-country BioProjects	PRJNA307706 (Puerto Rico, USA)
+Double counted runs	12 runs are counted under two countries, so the column sums above the total

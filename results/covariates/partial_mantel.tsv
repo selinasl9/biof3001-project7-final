@@ -1,0 +1,3 @@
+test	held_constant	n_contigs	n_pairs	r_virus_vs_tested	r_virus_vs_held	r_between_covariates	partial_r	p_value	permutations
+virus vs geography, holding host COI	host	104	5356	0.307	0.773	0.304	0.119	0.037	999
+virus vs host COI, holding geography	geography	104	5356	0.773	0.307	0.304	0.75	0.001	999
