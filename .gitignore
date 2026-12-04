@@ -39,3 +39,10 @@ __pycache__/
 
 # SPAdes assemblies of the runs Logan was missing
 results/logan_missing/assembly/
+
+# ESM-2 scoring: per-run logs and the NCBI references, both re-makeable
+results/esm2/*.log
+results/esm2/*.pdf
+results/esm2/reference_polyproteins.faa
+results/esm2/reference_peptides.tsv
+results/esm2/reference_regions.faa

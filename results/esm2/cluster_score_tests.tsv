@@ -1,0 +1,5 @@
+region	cluster	contigs	substitutions	mean_score	background_mean_score	mannwhitney_u	mannwhitney_p	contig_permutation_p	mean_divergence
+E	7	1	86	-0.0478	0.0563	30901.0	0.1019	0.3569	0.2005
+E	10	5	146	-0.0085	0.057	49590.0	0.1195	0.1518	0.0685
+NS5	7	1	98	0.0468	0.0326	60745.0	0.5197	0.61	0.1102
+NS5	10	5	301	0.0797	0.0203	165198.0	0.951	0.6368	0.0675
